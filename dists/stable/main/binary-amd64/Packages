@@ -1,26 +1,5 @@
 Package: aslcp
 Architecture: amd64
-Version: 2.2.0
-Priority: optional
-Section: net
-Maintainer: ASLCP <noreply@users.noreply.github.com>
-Installed-Size: 30018
-Depends: systemd, adduser, git
-Recommends: asl3
-Filename: pool/main/a/aslcp/aslcp_2.2.0_amd64.deb
-Size: 11339060
-MD5sum: edbf26e2185336fc7dc5972ce9c1a8e3
-SHA1: 4c5471b02cccc52b5a5229ec712cf115f8e4bdeb
-SHA256: 990864262d2879f2ce8484b7e88f7c1d368513482f08175d680a17e2835751a9
-SHA512: 6e29bd8ad61c98321e6fa829eca82cc144c2968d2280534124a3022dbbbdcf7734abcc4730b3374a0a9ef981c9c82e3bc43f85ce21d3eeb757786599a8e05369
-Homepage: https://w1jar.github.io/aslcp/
-Description: Web control panel for AllStarLink 3 nodes.
- Connect and disconnect links, watch live node status and manage favorites
- from a browser. Runs as an unprivileged service next to Asterisk and talks
- to it over AMI. A small root helper performs package updates on request.
-
-Package: aslcp
-Architecture: amd64
 Version: 2.2.1
 Priority: optional
 Section: net
@@ -97,6 +76,27 @@ MD5sum: 56348ee30517b60294e58e541ef4ddf1
 SHA1: 09bef09cddcc0d0f66802320b8530de0868972de
 SHA256: 151f1db308efe88b85cc85f899883813e7033a4c2f6cd79cb1819b015066ee4a
 SHA512: c9104aafcf2e5d7ec3e4b23b577e5962066a54ff66a878e1ef9d711176125981540bbb902f32e305db13b528c63c2c1d2f21689547f4636a01b390c65b899007
+Homepage: https://w1jar.github.io/aslcp/
+Description: Web control panel for AllStarLink 3 nodes.
+ Connect and disconnect links, watch live node status and manage favorites
+ from a browser. Runs as an unprivileged service next to Asterisk and talks
+ to it over AMI. A small root helper performs package updates on request.
+
+Package: aslcp
+Architecture: amd64
+Version: 2.4.3
+Priority: optional
+Section: net
+Maintainer: ASLCP <noreply@users.noreply.github.com>
+Installed-Size: 30226
+Depends: systemd, adduser, git
+Recommends: asl3
+Filename: pool/main/a/aslcp/aslcp_2.4.3_amd64.deb
+Size: 11412050
+MD5sum: fdd81835e3c7732c4f014af27421dc59
+SHA1: 3a85178636a99465571fac1f65499a3ad9db0ac3
+SHA256: 843499c31c507c0f88c4381e9c867c55caa9ae21dbbc3f296e501c277b1bb450
+SHA512: 5cb797e8f34a2618d53a165939c1d4cf79af19a386025ef83d715ea333af4ca0a703985df980b10ab5f5248b28998b35e73d675f12600da6b28715ffe5273363
 Homepage: https://w1jar.github.io/aslcp/
 Description: Web control panel for AllStarLink 3 nodes.
  Connect and disconnect links, watch live node status and manage favorites
